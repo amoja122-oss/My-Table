@@ -25,7 +25,7 @@ tbody tr:nth-child(even):hover{
     color: #fff;
 }
 
-/* tbody td:hover{
+tbody td:hover{
     background-color: red;
 
-} */
+}
